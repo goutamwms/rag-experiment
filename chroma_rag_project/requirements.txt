@@ -1,0 +1,9 @@
+langchain
+langchain-community
+langchain-openai
+chromadb
+pypdf
+pandas
+sentence-transformers
+unstructured
+python-dotenv
