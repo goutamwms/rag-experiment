@@ -31,13 +31,7 @@ pip install -r requirements.txt
 
 ---
 
-# STEP 3 — Configure Environment
-
-Rename `.env.example` to `.env` and update any required values.
-
----
-
-# STEP 4 — Run Application
+# STEP 3 — Run Application
 
 python app.py
 
